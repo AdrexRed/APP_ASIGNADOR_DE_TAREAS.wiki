@@ -1,6 +1,6 @@
 #### Planeacion
-* [Contrato] (contrato_aplicacion)
-* [Acta de inicio] (Acta de inicio)
+* [Contrato](contrato_aplicacion)
+* [Acta de inicio](Acta_de_inicio)
 #### Analisis
 #### Diseño
 #### Construccion
