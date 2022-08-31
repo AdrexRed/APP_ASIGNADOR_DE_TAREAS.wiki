@@ -1,8 +1,7 @@
 #### Planeacion
 * [Contrato](contrato_aplicacion)
 * [Acta de inicio](Acta_de_inicio)
-#### Analisis
+#### Análisis
 #### Diseño
-#### Construccion
-#### Pruebas
-#### Implementacion 
+#### Desarrollo
+#### Verificación
