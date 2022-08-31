@@ -1,7 +1,6 @@
 #### Planeacion
 * [Contrato](contrato_aplicacion)
 * [Acta de inicio](Acta_de_inicio)
-* [Firmar Acta de inicio](Firmar_acta_de_inicio)
 * [Presentar calendario](Presentar_Calendario)
 #### Análisis
 * [Lista de requerimientos](Lista_de_requerimientos)
