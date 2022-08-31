@@ -16,7 +16,7 @@
 * [Inicio de codificacion](Codificacion_del_codigo)
 * [sprint uno](Primer_sprint)
 * [sprint dos](Segundo_sprint)
-* [sprint tres](Tercer sprint)
+* [sprint tres](Tercer_sprint)
 * [sprint cuatro](Cuarto_sprint)
 * [sprint cinco](Quinto_sprint)
 #### Implementación
