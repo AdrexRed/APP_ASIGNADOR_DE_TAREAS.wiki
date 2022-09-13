@@ -1,3 +1,2 @@
-| Código | Descripción | Usuario | Desarrollador |
-|   ---  |      ---    |   ---   |     ---       |
+A continuación está el documento donde se encuentran los requerimientos 
                        
