@@ -7,10 +7,10 @@
 * [Firma de acta de requerimientos](Firma_de_requerimientos)
 * [Casos de uso](entrega_casos_de_uso)
 #### Diseño
-* [Diagrama de actividad](Entrega_diagrama_de_Actividad)
-* [Diagrama de bases de datos](Entrega_diseño_de_base_de_datos)
+* [Diseño de pantallas](Entrega_diseño_de_pantallas)
+* [Diseño de despliegue](Entrega_diseño_de_despliegue)
 * [Diagrama de clases](Entrega_diagrama_de_clases)
-* [Diagrama de secuencia](Entrega_de_diagrama_de_secuencias)
+* [Diseño de componentes](Diseño_de_componentes)
 * [Prototipo no funcional](Entrega_Mackup)
 #### Desarrollo
 * [Inicio de codificacion](Codificacion_del_codigo)
