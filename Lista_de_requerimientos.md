@@ -1,4 +1,4 @@
-|Caso de uso Usuario|
+| Caso de uso Usuario |
 | --- | --- | --- |
 | código | Nombre corto | Prioridad |
 | --- | --- | --- |
