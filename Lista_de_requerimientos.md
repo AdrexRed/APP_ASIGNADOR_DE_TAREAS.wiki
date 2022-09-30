@@ -1,21 +1,3 @@
-| Caso de uso Usuario |||
-| --- | --- | --- |
-| código | Nombre corto | Prioridad |
-| [CU01](CU01_Adicionar_Articulo) | Crear Rol |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU04](CU01_Adicionar_Articulo) | Registro |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU05](CU02_Actualizar_Stock&Precio) | Ingreso al sistema | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU06](CU03_Modificar_Articulo) | Complejidad contraseña | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU07](CU04_Eliminar_Articulo) | Registro contraseña | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU08](CU05_Buscar_Articulo) | Cerrar sesión | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-|Caso de uso Estudiante|
-| código | Nombre corto | Prioridad |
-| [CU09](CU06_Consultar_Lista_Inventario_Actual) | Ver tarea | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU010](CU07_Consultar_Lista_Inventario_Filtrado) | Asignar tarea | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-|Caso de uso Profesor|
-| código | Nombre corto | Prioridad |
-| [CU011](CU01_Adicionar_Articulo) | Crear tarea |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU012](CU02_Actualizar_Stock&Precio) | Asignar tarea |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU013](CU03_Modificar_Articulo) | Ver tareas asignadas |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU014](CU04_Eliminar_Articulo) | Modificar tareas asignadas |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU015](CU05_Buscar_Articulo) | Calificar tareas |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-                    
+| Código |  Descripción | Usuario | Desarrollador | Aprobación | Justificación (En caso de No) |
+| --- |  --- | --- | --- | --- | --- |
+| RQ01 | El usuario adiciona un artículo con el nombre y serial del tipo de articulo. Después de que el programa valida si la información ingresada no se encuentra registrada el usuario agrega la cantidad del articulo (stock) y su precio por unidad. La aplicación por su parte guarda el nuevo artículo con la fecha y hora de adición, o por su defecto la fecha de la última adición de ese mismo artículo, además de almacenar el valor bruto del articulo basado en su precio por unidad. | El usuario | Cristian Felipe Marín Benavides | Si ||
