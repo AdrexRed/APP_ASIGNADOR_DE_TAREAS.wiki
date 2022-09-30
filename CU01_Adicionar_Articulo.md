@@ -7,22 +7,22 @@
 | Código | CU01 |
 | Nombre | Registro|
 | Actor | Administrador |
-| Descripción | Adicionar un articulo con su nombre el cual no puede contener caracteres especiales (ej. @) y con su serial que representa el tipo de articulo que es con una longitud de 3 caracteres numéricos y 2 caracteres alfabéticos los cuales deben ser los primeros. |
-| Datos entrada | Nombre y serial |
+| Descripción | El administrador creará dos roles (estudiante y profesor) Los cuales tendrán las siguientes características: El estudiante podria ver las tareas asignadas y subir las tareas, en cuanto al profesor podra crear una tarea, asignar una tarea aun estudiante, modificar una tarea, ver sus tareas asignadas y calificar las tareas |
+| Datos entrada | Nombre y permisos |
 | Datos salida | N/A |
 | Requerimiento base | RQ01 |
 | Precondiciones | N/A |
 | Postcondiciones | N/A |
-| Dependencias | N/A |
-| Mockup | ![CU01](https://user-images.githubusercontent.com/47839414/192638198-103dfb9c-336f-4bba-8d92-e52a201b2c98.png) |
+| Dependencias | MU-RF02 Rol cliente MU-RF03 Rol proveedor  |
+| Mockup |  |
 | Autor | Cristian Felipe Marin Benavides - 27/09/2022 |
 
 ## Flujo
 
 | Actor | Sistema |
 | --- | --- |
-|1. Digitar datos de entrada ||
-|2. Oprimir el botón "Adicionar" | 3. Validar que los campos de los datos no estén vacíos |
+|1. Crear rol||
+|2. Seleccionar los permisos de cada atributo en el listado de atributos | 3. Validar que los campos de los datos no estén vacíos |
 || 4. Validar que el serial sea un numero entero no negativo y el nombre no contenga caracteres especiales |
 || 5. Almacenar articulo con el nombre y la serial |
 || 6. Generar alerta con el mensaje "¡Ingresado exitosamente!" |
