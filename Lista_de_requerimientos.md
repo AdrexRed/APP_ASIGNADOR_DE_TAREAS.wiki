@@ -9,10 +9,10 @@
 | MU-RF06 | La contraseña debe cumplir con los siguientes requisitos de complejidad:Letras mayúsculas(A-Z),Letras minúsculas(a-z),Números (0-9)Esta debe ser de 8 a 12 caracteres como mínimo| Estudiante, Profesor | Andres Camilo Machuca Rodriguez | Si ||
 | MU-RF07 |En el momento de hacer el registro el usuario (profesor o estudiante) debe colocar una contraseña acorde al requerimiento MU-RF03 | Estudiante, Profesor | Andres Camilo Machuca Rodriguez | Si ||
 | MU-RF8 |Los usuarios desde la cuenta autenticada (MU-RF03) podrá en la sección de menú cerrar sesión, saliendo de la aplicación sin eliminar la cuenta ni desinstalar la aplicación | Estudiante, Profesor | Andres Camilo Machuca Rodriguez | Si ||
-| Modulo Estudiante| |  |  |  | |
+### Modulo Estudiante
 | FE-RF01 |El estudiante podrá ver una tarea en la cual se agrega una descripción de ella en la que se le especificará la fecha de inicio y terminación de la tarea, también podrá ver el estado de las tareas pendientes que ya tiene asignadas previamente por el docente | Estudiante| Andres Camilo Machuca Rodriguez | Si ||
 | FE-RF02 |El estudiante podrá subir el trabajo correspondiente para completar la tarea y marcarla como finalizada para que el docente proceda a revisarla | Estudiante| Andres Camilo Machuca Rodriguez | Si ||
-| Modulo Profesor| |  |  |  | |
+### Modulo Profesor
 | FP-RF01 |Los profesores podrán crear las tareas con los respectivos requerimientos y tiempos estipulados por el docente | Profesor| Andres Camilo Machuca Rodriguez | Si ||
 | FP-RF02 |Los profesores podrán asignar las tareas previamente creadas en el requerimiento FP-RF01, las tareas serán asignadas a los estudiantes según directriz del docente  | Profesor| Andres Camilo Machuca Rodriguez | Si ||
 | FP-RF03 |Los profesores podrán ver las tareas asignadas a los estudiantes y validar su estado y progresos    | Profesor| Andres Camilo Machuca Rodriguez | Si ||
