@@ -2,8 +2,6 @@
 | --- | --- | --- |
 | código | Nombre corto | Prioridad |
 | [CU01](CU01_Adicionar_Articulo) | Crear Rol |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU02](CU02_Actualizar_Stock&Precio) | Rol Estudiante | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU03](CU03_Modificar_Articulo) | Rol Profesor | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 | [CU04](CU01_Adicionar_Articulo) | Registro |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 | [CU05](CU02_Actualizar_Stock&Precio) | Ingreso al sistema | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 | [CU06](CU03_Modificar_Articulo) | Complejidad contraseña | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
