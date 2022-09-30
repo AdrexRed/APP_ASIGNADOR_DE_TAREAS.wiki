@@ -1,6 +1,7 @@
 | Caso de uso Usuario |
 
 | código | Nombre corto | Prioridad |
+| --- | --- | --- |
 | [CU01](CU01_Adicionar_Articulo) | Adicionar Articulo | [x] Alta [ ] Media [ ] Baja |
 | [CU02](CU02_Actualizar_Stock&Precio) | Actualizar Stock y Precio por unidad | [x] Alta [ ] Media [ ] Baja |
 | [CU03](CU03_Modificar_Articulo) | Modificar Articulo | [x] Alta [ ] Media [ ] Baja |
