@@ -6,6 +6,7 @@
 * [Lista de requerimientos](Lista_de_requerimientos)
 * [Firma de acta de requerimientos](Firma_de_requerimientos)
 * [Casos de uso](entrega_casos_de_uso)
+* [Diagrama Casos de uso](diagrama_casos_de_uso)
 #### Diseño
 * [Diseño de pantallas](Entrega_diseño_de_pantallas)
 * [Diseño de despliegue](Entrega_diseño_de_despliegue)
