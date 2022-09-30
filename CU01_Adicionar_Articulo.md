@@ -4,31 +4,31 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU01 |
-| Nombre | Registro|
+| Código | CU02 |
+| Nombre | Registrar usuarios|
 | Actor | Administrador |
-| Descripción | El administrador creará dos roles (estudiante y profesor) Los cuales tendrán las siguientes características: El estudiante podria ver las tareas asignadas y subir las tareas, en cuanto al profesor podra crear una tarea, asignar una tarea aun estudiante, modificar una tarea, ver sus tareas asignadas y calificar las tareas |
-| Datos entrada | Nombre y permisos |
+| Descripción | El sistema le solicitará al usuario (estudiante, administrador y profesor) que introduzca nombre de usuario, contraseña, correo electrónico y debe seleccionar el rol, que se almacenara en la base de datos  |
+| Datos entrada | Nombre de usuario, contraseña, correo electrónico |
 | Datos salida | N/A |
-| Requerimiento base | RQ01 |
+| Requerimiento base | MU-RF01,MU-RF02,MU-RF03 |
 | Precondiciones | N/A |
 | Postcondiciones | N/A |
-| Dependencias | MU-RF02 Rol cliente MU-RF03 Rol proveedor  |
+| Dependencias | MU-RF05 Ingreso al sistema ,MU-RF06 Complejidad Contraseña, MU-RF07 Registro Contraseña  |
 | Mockup |  |
-| Autor | Cristian Felipe Marin Benavides - 27/09/2022 |
+| Autor | Andres Camilo Machuca Rodriguez- 27/09/2022 |
 
 ## Flujo
 
 | Actor | Sistema |
 | --- | --- |
-|1. Crear rol||
-|2. Seleccionar los permisos de cada atributo en el listado de atributos | 3. Oprimir el botón " guardar" ||
+|1. selecciona la opción de registro||
+|2. Colocar los datos indicados ( nombre de usuario, contraseña y correo) y seleccionar el respectivo rol | 3. Oprimir el botón " guardar" ||
 
 ## Flujo alterno
 
 | Paso | Solución |
 | --- | --- |
-|3. No se selecciona ningún atributo | 3.1 No almaceno los datos |
+|3. no | 3.1 No almaceno los datos |
 || 3.2 Mostrar mensaje en pantalla "No hay atributos seleccionados, Seleccione atributos" |
 
 
