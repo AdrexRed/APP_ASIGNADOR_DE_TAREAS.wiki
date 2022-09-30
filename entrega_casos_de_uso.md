@@ -17,6 +17,4 @@
 | [CU012](CU03_Modificar_Articulo) | Consultar tareas asignadas |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 | [CU013](CU04_Eliminar_Articulo) | Modificar tareas asignadas |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 | [CU014](CU05_Buscar_Articulo) | Calificar tareas |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-                    
-
-[casos de uso.docx](https://github.com/AdrexRed/APP_ASIGNADOR_DE_TAREAS/files/9629884/casos.de.uso.docx)
+                  
