@@ -3,13 +3,13 @@
 | código | Nombre corto | Prioridad |
 | [CU01](CU01_Adicionar_Articulo) | Crear Rol |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 | [CU04](CU01_Adicionar_Articulo) | Registrar usuario |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU05](CU02_Actualizar_Stock&Precio) | Ingreso al sistema | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU05](CU02_Actualizar_Stock&Precio) | Ingresar al sistema | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 | [CU06](CU04_Eliminar_Articulo) | Registrar contraseña | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 | [CU07](CU05_Buscar_Articulo) | Cerrar sesión | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 |Caso de uso Estudiante|
 | código | Nombre corto | Prioridad |
 | [CU08](CU06_Consultar_Lista_Inventario_Actual) | Consultar tarea | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU09](CU07_Consultar_Lista_Inventario_Filtrado) | subir tarea | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU09](CU07_Consultar_Lista_Inventario_Filtrado) | Subir tarea | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 |Caso de uso Profesor|
 | código | Nombre corto | Prioridad |
 | [CU010](CU01_Adicionar_Articulo) | Crear tarea |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
