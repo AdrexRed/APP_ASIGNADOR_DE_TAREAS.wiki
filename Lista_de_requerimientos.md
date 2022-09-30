@@ -1,4 +1,4 @@
-| Modulo Usuario | |  |  |  | |
+| Modulo Usuario |  --- | --- | --- | --- | --- |
 | Código |  Descripción | Usuario | Desarrollador | Aprobación | Justificación (En caso de No) |
 | --- |  --- | --- | --- | --- | --- |
 | MU-RF01 | El administrador creará dos roles (estudiante y profesor) donde se le asignan atributos específicos a cada uno | Administrador | Andres Camilo Machuca Rodriguez | Si ||
