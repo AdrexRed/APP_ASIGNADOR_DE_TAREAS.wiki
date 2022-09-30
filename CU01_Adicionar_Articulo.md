@@ -22,23 +22,15 @@
 | Actor | Sistema |
 | --- | --- |
 |1. Crear rol||
-|2. Seleccionar los permisos de cada atributo en el listado de atributos | 3. Validar que los campos de los datos no estén vacíos |
-|| 4. Validar que el serial sea un numero entero no negativo y el nombre no contenga caracteres especiales |
-|| 5. Almacenar articulo con el nombre y la serial |
-|| 6. Generar alerta con el mensaje "¡Ingresado exitosamente!" |
+|2. Seleccionar los permisos de cada atributo en el listado de atributos | 3. Oprimir el botón " guardar" ||
 
 ## Flujo alterno
 
 | Paso | Solución |
 | --- | --- |
-|3. Los campos de los datos están vacíos | 3.1 No almaceno los datos |
-|| 3.2 Mostrar mensaje en pantalla "No hay datos ingresados, ingrese datos nuevamente" |
+|3. No se selecciona ningún atributo | 3.1 No almaceno los datos |
+|| 3.2 Mostrar mensaje en pantalla "No hay atributos seleccionados, Seleccione atributos" |
 
-| Paso | Solución |
-| --- | --- |
-|4. El nombre contiene caracteres especiales o el serial no es un numero positivo | 4.1 No almaceno los datos |
-|| 4.2 Mostrar mensaje en pantalla "Información no valida contiene (caracteres especiales) o el numero no es un entero positivo" |
-|| 4.3 Mostrar mensaje en pantalla "Error, Ingrese nuevamente los datos" |
 
 ## Excepciones
 
