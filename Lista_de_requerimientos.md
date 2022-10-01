@@ -13,7 +13,7 @@
 | Código |  Descripción | Usuario | Desarrollador | Aprobación | Justificación (En caso de No) |
 | --- |  --- | --- | --- | --- | --- |
 | FE-RF01 |El estudiante podrá ver una tarea en la cual se agrega una descripción de ella en la que se le especificará la fecha de inicio y terminación de la tarea, también podrá ver el estado de las tareas pendientes que ya tiene asignadas previamente por el docente | Estudiante| Andres Camilo Machuca Rodriguez | Si ||
-| FE-RF02 |El estudiante podrá subir el trabajo correspondiente para completar la tarea y marcarla como finalizada para que el docente proceda a revisarla | Estudiante| Andres Camilo Machuca Rodriguez | Si ||
+| FE-RF02 |El estudiante podrá realizar el trabajo correspondiente para completar la tarea y marcarla como finalizada para que el docente proceda a revisarla | Estudiante| Andres Camilo Machuca Rodriguez | Si ||
 ### Modulo Profesor
 | Código |  Descripción | Usuario | Desarrollador | Aprobación | Justificación (En caso de No) |
 | --- |  --- | --- | --- | --- | --- |
