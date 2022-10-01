@@ -21,7 +21,7 @@
 
 | Actor | Sistema |
 | --- | --- |
-|1. Ir al apartado "cerrar sesión" ||| 2. Darle clic al botón registrar||
+|1. Ir al apartado "cerrar sesión" | 2. Darle clic al botón registrar||
 
 ## Flujo alterno
 
