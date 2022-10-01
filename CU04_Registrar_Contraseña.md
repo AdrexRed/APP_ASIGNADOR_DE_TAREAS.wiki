@@ -1,4 +1,4 @@
-##Registrar Contraseña
+## Registrar Contraseña
 
 | Campo | Información |
 | --- | --- |
