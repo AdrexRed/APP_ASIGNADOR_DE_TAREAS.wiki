@@ -1,6 +1,4 @@
-# Adicionar Articulo
-
-## Identificación
+## Consultar Tarea
 
 | Campo | Información |
 | --- | --- |
