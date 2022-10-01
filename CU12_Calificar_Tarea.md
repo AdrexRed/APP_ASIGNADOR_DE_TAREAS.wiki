@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU12 |
+| Código | CU012 |
 | Nombre | Calificares Tareas |
 | Actor | Profesor |
 | Descripción | El profesor se debe dirigir al apartado "mis tareas" ahí seleccionará la tarea que se encuentre finalizada, luego dará clic en el botón, calificar, una vez ahí podrá dejar correcciones y anotaciones a la tarea y posteriormente dar una nota de 0 a 5, una vez finalizada la edición se procederá a dar clic en el botón guardar  |
