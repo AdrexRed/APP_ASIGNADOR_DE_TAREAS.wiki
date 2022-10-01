@@ -4,7 +4,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU0 |
+| Código | CU04 |
 | Nombre | Registrar contraseña |
 | Actor | usuario |
 | Descripción | El usuario (Estudiante, profesor, Administrador) Debe registrar una contraseña en el momento del registro al aplicativo, para ello la contraseña debe cumplir con el requerimiento MU-RF06 y MU-RF07  |
