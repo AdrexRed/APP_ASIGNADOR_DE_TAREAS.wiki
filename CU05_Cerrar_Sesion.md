@@ -1,6 +1,4 @@
-# Adicionar Articulo
-
-## Identificación
+## Cerrar Sesión
 
 | Campo | Información |
 | --- | --- |
