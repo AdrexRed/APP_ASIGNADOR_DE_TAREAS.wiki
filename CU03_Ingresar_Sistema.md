@@ -1,6 +1,4 @@
-# Adicionar Articulo
-
-## Identificación
+## Ingresar al Sistema
 
 | Campo | Información |
 | --- | --- |
