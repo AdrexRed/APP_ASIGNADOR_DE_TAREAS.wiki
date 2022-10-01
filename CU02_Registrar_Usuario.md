@@ -1,6 +1,4 @@
-# Adicionar Articulo
-
-## Identificación
+## Registrar Usuario
 
 | Campo | Información |
 | --- | --- |
