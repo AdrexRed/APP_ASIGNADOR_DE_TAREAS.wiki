@@ -35,4 +35,4 @@
 
 | Excepción | Solución |
 | --- | --- |
-| El módulo autenticacion no se encuentra habilitado | Guardar log del error y reiniciar aplicación |
+| El módulo autenticación no se encuentra habilitado | Guardar log del error y reiniciar aplicación |
