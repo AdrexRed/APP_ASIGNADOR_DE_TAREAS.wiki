@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU1 |
+| Código | CU011 |
 | Nombre | Modificar Tareas |
 | Actor | Profesor |
 | Descripción | El profesor se debe dirigir al apartado "mis tareas" ahí seleccionará la tarea que desea modificar, luego dará clic en el botón, editar, una vez ahí podrá editar cualquier aspecto de la tarea, una vez finalizada la edición se procederá a dar clic en el botón guardar  |
