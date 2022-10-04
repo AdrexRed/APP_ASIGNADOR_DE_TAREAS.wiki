@@ -1,3 +1,3 @@
 |Diagrama de clases | 
 | --- |
-|![image](https://user-images.githubusercontent.com/112134882/193949307-32d80b45-212a-4ada-8226-edab7b8072fa.png)|
+|![image](https://user-images.githubusercontent.com/112134882/193951273-3e70494c-fcd3-4b6a-8e2d-5cebe71707c8.png)|
