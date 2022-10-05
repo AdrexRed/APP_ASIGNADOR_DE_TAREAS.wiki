@@ -10,6 +10,7 @@
 #### Diseño
 * [Diseño de pantallas](Entrega_diseño_de_pantallas)
 * [Diseño de despliegue](Entrega_diseño_de_despliegue)
+* [Diagrama de cconcepto](Entrega_diagrama_de_concepto)
 * [Diagrama de clases](Entrega_diagrama_de_clases)
 * [Diseño de componentes](Diseño_de_componentes)
 * [Prototipo no funcional](Entrega_Mackup)
