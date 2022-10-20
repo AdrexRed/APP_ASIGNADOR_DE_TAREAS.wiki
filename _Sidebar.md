@@ -8,11 +8,11 @@
 * [Casos de uso](entrega_casos_de_uso)
 * [Diagrama Casos de uso](diagrama_casos_de_uso)
 #### Diseño
-* [Diseño de pantallas](Entrega_diseño_de_pantallas)
-* [Diseño de despliegue](Entrega_diseño_de_despliegue)
+* [Diseño de Secuencia](Entrega_diagrama_de_secuencia)
+* [Diseño de Actividad](Entrega_diagrama_de_actividad)
 * [Diagrama de concepto](Entrega_diagrama_de_concepto)
 * [Diagrama de clases](Entrega_diagrama_de_clases)
-* [Diseño de componentes](Diseño_de_componentes)
+* [Diseño de bases de datos](Entrega_diagrama_bases_de_datos)
 * [Prototipo no funcional](Entrega_Mackup)
 #### Desarrollo
 * [Inicio de codificacion](Codificacion_del_codigo)
