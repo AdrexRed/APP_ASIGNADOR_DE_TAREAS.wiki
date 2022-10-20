@@ -8,7 +8,6 @@
 * [Casos de uso](entrega_casos_de_uso)
 * [Diagrama Casos de uso](diagrama_casos_de_uso)
 #### Diseño
-* [Diseño de Secuencia](Entrega_diagrama_de_secuencia)
 * [Diseño de Actividad](Entrega_diagrama_de_actividad)
 * [Diagrama de concepto](Entrega_diagrama_de_concepto)
 * [Diagrama de clases](Entrega_diagrama_de_clases)
